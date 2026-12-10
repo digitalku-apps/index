@@ -11,7 +11,7 @@ For the full explanation, see [README.md](README.md) and the [docs/](docs/) fold
 - The database must stay portable: SQLite, MySQL 8, MariaDB 10.6+, PostgreSQL 14+.
 - UI languages: id (default), en, ar (RTL). Documentation (`index/` and package READMEs) is written in English; the
   user guides in `guides/` exist in English (`guides/en/`) and Indonesian (`guides/id/`). Specifications in
-  `docs/spec/` are in Indonesian. Commit messages are in Indonesian.
+  `docs/spec/` are in English. Commit messages are in Indonesian.
 - Single-tenant, shared-hosting ready. Distribution is a complete zip (no Composer/Node on the server).
 
 ## Monorepo folder map

@@ -41,7 +41,7 @@ new app, module or theme, and what the organization owner has to do.
 | Contribute | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Work as an AI agent | [AGENTS.md](AGENTS.md) and [llms.txt](llms.txt) |
 
-> File names in `docs/` and `guides/` keep their Indonesian names so that existing links keep working.
+> File names in `docs/` keep their Indonesian names (for example `13-panduan-operator.md`) so that existing links keep working.
 
 ## Repository map in the `digitalku-apps` org
 
@@ -80,9 +80,9 @@ Every repository below is generated automatically from the monorepo. Issues and 
 ### Themes (public frontend look, no PHP)
 | Repo | Themes inside |
 |---|---|
-| [`theme-siakad-kampus`](https://github.com/digitalku-apps/theme-siakad-kampus) | classic, modern, minimal |
-| [`theme-ecommerce`](https://github.com/digitalku-apps/theme-ecommerce) | classic, modern, minimal |
-| [`theme-berita`](https://github.com/digitalku-apps/theme-berita) | portal, magazine, minimal |
+| [`theme-siakad-kampus`](https://github.com/digitalku-apps/theme-siakad-kampus) | classic, modern, minimal, portal, executive, admission |
+| [`theme-ecommerce`](https://github.com/digitalku-apps/theme-ecommerce) | classic, modern, minimal, atelier, voltage, pasar, bloom, nest |
+| [`theme-berita`](https://github.com/digitalku-apps/theme-berita) | portal, magazine, minimal, pulse, harian, sorot |
 | [`theme-webdesa`](https://github.com/digitalku-apps/theme-webdesa) | asri, modern, minimal |
 
 ## Principles in brief
@@ -96,7 +96,7 @@ Every repository below is generated automatically from the monorepo. Issues and 
 
 ## Specifications
 
-The full specifications live in the monorepo, folder [`docs/spec/`](https://github.com/digitalku-apps/digitalku/tree/main/docs/spec). They are written in Indonesian:
+The full specifications live in the monorepo, folder [`docs/spec/`](https://github.com/digitalku-apps/digitalku/tree/main/docs/spec). They are written in English:
 
 | Spec | Topic |
 |---|---|
